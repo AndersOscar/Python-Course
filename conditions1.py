@@ -637,8 +637,48 @@ set1 = {10, 20, 30, 40, 50}
 set2 = {30, 40, 50, 60, 70}
 set1 -= set2
 print(set1)
-"""
+
 #P7.5 Given two Python sets (set1 = 10, 20, 30, 40, 50 and set2 = 30, 40, 50, 60, 70), write a program that returns a set of elements present in set1 or set2, but not both.
 set1 = {10, 20, 30, 40, 50}
 set2 = {30, 40, 50, 60, 70}
 print(set1 ^ set2)
+
+#P7.5 Given two Python sets (set1 = 10, 20, 30, 40, 50 and set2 = 30, 40, 50, 60, 70), write a program that returns a set of elements present in set1 or set2, but not both.
+set1 = {10, 20, 30, 40, 50}
+set2 = {30, 40, 50, 60, 70}
+print(set1 ^ set2)
+
+#P7.6 Given two Python sets (set1 = 10, 20, 30, 40, 50 and set2 = 30, 40, 50, 60, 70), write a program that checks if they have any elements in common. If yes, display the common elements
+set1 = {10, 20, 30, 40, 50}
+set2 = {30, 40, 50, 60, 70}
+if set1 & set2:
+    print(f"You have {set1 & set2} in common.")
+else:
+    print("Ypu dont have any numbers in common.")
+
+#P8.1 Write a function that outputs ’Hello World!’.
+def greeting():
+    print("hello world")
+
+greeting()
+
+#P8.2 Write a program to create a function that takes two arguments, name and age, and print their value.
+
+def name_age(name, age):
+    print(f"Your name is {name} and your age is {age} years old!")
+
+name = input("What is your name? ")
+age = int(input("How old are you? "))
+name_age(name, age)
+
+
+#P8.3 Write a program that prints the factorial (n! = 1 · 2 . . . · (n − 1) · n) of a number n.
+def factorial(n):
+    count = 1
+    for i in range(1, n+1):
+        count*=i
+    return count
+print(factorial(int(input("What factorial are you looking for? "))))
+"""
+
+# P8.4 Write a program to create function func1() to accept a variable length of arguments and print their value.
