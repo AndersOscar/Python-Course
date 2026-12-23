@@ -679,6 +679,37 @@ def factorial(n):
         count*=i
     return count
 print(factorial(int(input("What factorial are you looking for? "))))
-"""
+
 
 # P8.4 Write a program to create function func1() to accept a variable length of arguments and print their value.
+def func1(*args):
+    for i in args:
+        print(i)
+
+func1(1,10,40)
+func1(30,10,5)
+
+#P8.5 Write a program that calculates the area of a circle (π · r2) as well as the volume of a cylinder π · r2 · h
+def area(r):
+    return r**2*3.14
+
+def volume(r, h):
+    return r**2*h*3.14
+
+print(area(3))
+print(volume(3,4))
+
+#P8.6 Write a function that return the mean of a list of numbers.
+def mean(numbers):  
+    return sum(numbers)/len(numbers)
+
+print(mean([9,4,5,2,4,5]))
+"""
+#P8.7 Write a function that given a list of numbers, it returns another list with the square of the numbers.
+def squared(numbers):
+    newlist=[]
+    for i in range(len(numbers)):
+       newlist.append(numbers[i]**2)
+    return newlist   
+
+print(squared([2,3,4,5,6]))
